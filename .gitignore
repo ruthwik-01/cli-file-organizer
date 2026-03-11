@@ -1,0 +1,12 @@
+# Compiled Executables
+*.exe
+*.o
+*.out
+
+# Windows OS temporary files
+Thumbs.db
+Desktop.ini
+
+# IDE/Editor folders 
+.vscode/
+.idea/
